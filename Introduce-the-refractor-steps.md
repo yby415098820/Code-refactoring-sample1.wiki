@@ -8,7 +8,7 @@ goal:
 3. make code more abstractly and clearly.and make config more flexible.
 
 steps
-********1. add the origin file ********
+**1. add the origin file **
 client code
 ActivityLayer.ts
 ActivityUtil.ts
