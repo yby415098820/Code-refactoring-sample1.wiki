@@ -6,8 +6,6 @@ goal:
 1. designer can update the opening time,the activity config much more easily than before.
 2. programmers can add another or update one activity in 10 minutes , now it needs to modify many places in the socking code!
 3. make code more abstractly and clearly.and make config more flexible.
-
-steps
 ** 1. add the origin file **
 client code
 ActivityLayer.ts
