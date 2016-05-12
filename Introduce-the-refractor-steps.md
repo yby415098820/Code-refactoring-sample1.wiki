@@ -9,6 +9,7 @@ goal:
 
 
 `client`
+
 **1. add the origin file.**
 
 ActivityLayer.ts
@@ -26,6 +27,40 @@ ActivityLayer.ts
 **4. remove the instance create , to the config by call function**
 
 at last, the activityLayer reduce from 374lines to 110 lines, the config in is 80 lines
+class ActivityUtil {
+enum ActivityType {
+
+    // 活动页面中的活动
+    LIFE_CARD = 1,                      // 终生月卡; todo delete
+    CAT_GO = 2,                            // 招财猫; d
+    BLACK_MARKET = 3,                       // 黑市; d
+    .....
+    public static config = [
+        {
+            arrName : "fruit",
+            arrBarName : "水果机",
+            type : ActivityType.FRUIT,
+            getInstance :function(){
+                return new uiskins.ActivityFruit();
+            },
+
+        },           
+        {
+            arrName : "newbag",
+            arrBarName : "首充奖励",
+            type : ActivityType.NEWGIFT,
+            getInstance :function(){
+                return new uiskins.ActivityNewBagGroup();
+            },
+
+        },
+     ....
+
+
+
+
+5.
+the designers said that they want to implement the one activity template, many activity instances. For example , A,B activitys are same code(class), but the details are different. So the server will send the client array of activitys config, then the client create the activitys configs.
 
 
 
