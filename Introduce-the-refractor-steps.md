@@ -24,7 +24,7 @@ ActivityLayer.ts
 
 `server`
 
-**4. remove the instance create , to the config by call function**
+**4.move the instance create from ActivityLayer, to the config of ActivityUtil.ts by call function**
 
 at last, the activityLayer reduce from 374lines to 110 lines, the config in is 80 lines
 class ActivityUtil {
@@ -59,7 +59,8 @@ enum ActivityType {
 
 
 
-5.
+**5. move the configs from client to server**
+
 the designers said that they want to implement the one activity template, many activity instances. For example , A,B activitys are same code(class), but the details are different. So the server will send the client array of activitys config, then the client create the activitys configs.
 
 
